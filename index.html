@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5×5 — Подготовка к ЕГЭ и ОГЭ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span>5×5</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="calculator.html">Калькулятор баллов</a>
+        <a href="diagnostics.html">Диагностика</a>
+        <a href="blanks.html">Тренажер бланков</a>
+        <a href="index.html#tariffs">Тарифы</a>
+      </nav>
+      <button type="button" class="header-cta pulse-on-click" data-open-floating-form>Бесплатный пробный урок</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="navMobile">
+      <a href="index.html">Главная</a>
+      <a href="calculator.html">Калькулятор баллов</a>
+      <a href="diagnostics.html">Диагностика</a>
+      <a href="blanks.html">Тренажер бланков</a>
+      <a href="index.html#tariffs">Тарифы</a>
+      <a href="#" data-open-floating-form>Бесплатный пробный урок</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section hero-with-video">
+      <div class="hero-video-bg">
+        <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+          <source src="assets/video/background.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="hero-eyebrow-dot"></span>
+            Набор на 2026/2027 открыт
+          </div>
+          <h1>
+            <span class="highlight">Поступи в вуз мечты</span>
+            с командой экспертов, которые сами сдали ЕГЭ на 100
+          </h1>
+          <p>Интерактивная платформа с ИИ-помощником, прогнозом баллов и системой мотивации. Подготовься к ЕГЭ/ОГЭ на 90+ и поступи<br>на бюджет.</p>
+          <div class="hero-form-wrap">
+            <form class="hero-form" id="heroForm" action="#" method="get">
+              <input type="email" name="email" placeholder="Ваш email" required>
+              <button type="submit" class="btn btn-cta pulse-on-click">Получить консультацию</button>
+            </form>
+          </div>
+          <div class="hero-social">
+            <div class="hero-social-rating">
+              <span class="hero-social-rating-stars">★★★★★</span>
+              <span>Рейтинг 4.9 на основе 500+ отзывов</span>
+            </div>
+            <div class="hero-social-logos">
+              <span class="hero-social-logo">МГУ</span>
+              <span class="hero-social-logo">ВШЭ</span>
+              <span class="hero-social-logo">МФТИ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title reveal">Наши преимущества</h2>
+        <p class="section-subtitle reveal">Всё необходимое для подготовки к экзаменам в одном месте</p>
+        <div class="features-grid">
+          <article class="card feature-card reveal">
+            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>ИИ-прогноз баллов</h3>
+            <p>Введи результаты пробников — узнай, сколько получишь на экзамене</p>
+            <a href="calculator.html" class="btn btn-secondary">Попробовать</a>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="card-icon"><i class="fas fa-brain"></i></div>
+            <h3>Персональная диагностика</h3>
+            <p>Тест из 7 вопросов выявит твои слабые темы</p>
+            <a href="diagnostics.html" class="btn btn-secondary">Пройти тест</a>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="card-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Система мотивации ❤️</h3>
+            <p>Жизни и дедлайны: не сдал домашки — теряешь жизнь. Восстанавливай бонусами</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="card-icon">
+              <div class="cube-3d-wrap">
+                <div class="cube-3d">
+                  <div class="face face-front"><i class="fas fa-cube"></i></div>
+                  <div class="face face-back"><i class="fas fa-atom"></i></div>
+                  <div class="face face-right"><i class="fas fa-dna"></i></div>
+                  <div class="face face-left"><i class="fas fa-vial"></i></div>
+                  <div class="face face-top"><i class="fas fa-heart"></i></div>
+                  <div class="face face-bottom"><i class="fas fa-graduation-cap"></i></div>
+                </div>
+              </div>
+            </div>
+            <h3>3D-визуализация</h3>
+            <p>Сложные темы — в 3D. Крути молекулу ДНК и сердце, разбирай опыты по физике</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="card-icon"><i class="fas fa-trophy"></i></div>
+            <h3>Рейтинги и уровни</h3>
+            <p>Соревнуйся с друзьями, получай награды и поднимайся в топ</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+            <h3>Тренажер бланков</h3>
+            <p>Научись заполнять бланки без ошибок и не потеряй 5+ баллов</p>
+            <a href="blanks.html" class="btn btn-secondary">Попробовать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tariffs -->
+    <section class="section" id="tariffs">
+      <div class="container">
+        <h2 class="section-title reveal">Тарифы</h2>
+        <p class="section-subtitle reveal">Выбери подходящий формат подготовки</p>
+        <div class="pricing-grid">
+          <article class="card pricing-card reveal">
+            <h3>🔰 Сам себе репетитор</h3>
+            <div class="price">1 490 <span>₽/мес</span></div>
+            <p class="price-year">при оплате за год — 1 290 ₽/мес</p>
+            <ul>
+              <li>📚 Вся теория в коротких видео</li>
+              <li>🤖 ИИ-помощник 24/7</li>
+              <li>📊 Прогноз баллов</li>
+              <li>📝 Тренажер бланков</li>
+              <li>❤️ Система жизней</li>
+            </ul>
+            <button type="button" class="btn btn-secondary pulse-on-click" style="width:100%" data-open-floating-form>Начать готовиться</button>
+          </article>
+          <article class="card pricing-card popular reveal">
+            <h3>🔥 С наставником</h3>
+            <div class="price">3 990 <span>₽/мес</span></div>
+            <p class="price-year">при оплате за год — 2 990 ₽/мес</p>
+            <ul>
+              <li>🔥 Всё из тарифа «Сам себе репетитор»</li>
+              <li>👨‍🏫 Живые вебинары каждую неделю</li>
+              <li>📋 Проверка домашки за 24 часа</li>
+              <li>💬 Чат с куратором</li>
+              <li>📈 Персональный план подготовки</li>
+            </ul>
+            <button type="button" class="btn btn-primary pulse-on-click" style="width:100%" data-open-floating-form>Хочу наставника</button>
+          </article>
+          <article class="card pricing-card reveal">
+            <h3>👑 VIP-сопровождение</h3>
+            <div class="price">7 990 <span>₽/мес</span></div>
+            <p class="price-year">при оплате за год — 5 990 ₽/мес</p>
+            <ul>
+              <li>👑 Всё из тарифа «С наставником»</li>
+              <li>🎯 Индивидуальные занятия с экспертом</li>
+              <li>📆 Личный календарь подготовки</li>
+              <li>⚡️ Приоритетная поддержка</li>
+              <li>🎓 Помощь с поступлением</li>
+            </ul>
+            <button type="button" class="btn btn-secondary pulse-on-click" style="width:100%" data-open-floating-form>Мне нужно всё</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section">
+      <div class="container">
+        <h2 class="section-title reveal">Отзывы</h2>
+        <p class="section-subtitle reveal">Что говорят наши ученики</p>
+        <div class="reviews-track" id="reviewsTrack">
+          <div class="card review-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">«Поступала в мед, нужна была химия. В школе вообще не объясняли. Здесь все темы разложили по полочкам, плюс эти тесты с диагностикой — сразу видно, что хромает. Сдала на 91. Мама до сих пор не верит.»</p>
+            <div class="author">
+              <div class="author-avatar">
+                <img src="assets/avatars/anna.svg" alt="Аватар Анны Смирновой — учёба с котёнком">
+              </div>
+              <div>
+                <div class="author-name">Анна Смирнова</div>
+                <div class="author-result">Химия: 91 балл</div>
+                <div class="author-city">Москва</div>
+              </div>
+            </div>
+          </div>
+          <div class="card review-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">«Пришла с нуля в ноябре, обществознание вообще не знала. Тут понравился формат: короткие видео и сразу тест. Не успеваешь заскучать. В итоге 86 баллов, поступила на бюджет в КФУ.»</p>
+            <div class="author">
+              <div class="author-avatar">
+                <img src="assets/avatars/karina.svg" alt="Аватар Карины Хасановой — заметки и чек-лист">
+              </div>
+              <div>
+                <div class="author-name">Карина Хасанова</div>
+                <div class="author-result">Обществознание: 86 баллов</div>
+                <div class="author-city">Казань</div>
+              </div>
+            </div>
+          </div>
+          <div class="card review-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">«Готовился с сентября, математика была моим кошмаром. Здесь понравилось, что не надо подстраиваться под группу — идёшь в своём темпе. В итоге 82 балла, для меня это победа.»</p>
+            <div class="author">
+              <div class="author-avatar">
+                <img src="assets/avatars/ilya.svg" alt="Аватар Ильи Морозова — ракетка из формул">
+              </div>
+              <div>
+                <div class="author-name">Илья Морозов</div>
+                <div class="author-result">ЕГЭ профиль: 82 балла</div>
+                <div class="author-city">Казань</div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span>5×5</span></div>
+        <p>Подготовка к ЕГЭ и ОГЭ с ИИ-помощником и интерактивными инструментами. Поступи в вуз мечты.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="mailto:5×5_msc@gmail.com">5×5_msc@gmail.com</a></li>
+          <li><a href="tel:+78007642975">8 800 764-29-75</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Соцсети</h4>
+        <ul>
+          <li><a href="https://vk.ru/about" target="_blank" rel="noopener" aria-label="ВКонтакте"><i class="fab fa-vk"></i> ВКонтакте</a></li>
+          <li><a href="https://web.telegram.org/" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i> Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 5×5. ООО «5×5». Политика конфиденциальности.</p>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <div class="floating-cta">
+    <button type="button" class="floating-cta-btn pulse-on-click" data-open-floating-form title="Бесплатный пробный урок">Пробный урок</button>
+  </div>
+  <div class="floating-form-overlay" id="floatingFormOverlay"></div>
+  <div class="floating-form" id="floatingForm">
+    <h3>Бесплатный пробный урок</h3>
+    <form id="floatingFormEl">
+      <div class="form-group">
+        <label for="floatName">Имя</label>
+        <input type="text" id="floatName" name="name" placeholder="Как к вам обращаться?" required>
+      </div>
+      <div class="form-group">
+        <label for="floatPhone">Телефон</label>
+        <input type="tel" id="floatPhone" name="phone" placeholder="+7 (___) ___-__-__" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Записаться</button>
+    </form>
+  </div>
+
+  <div class="success-modal-overlay" id="successModalOverlay">
+    <div class="success-modal">
+      <h3>Спасибо!</h3>
+      <p id="successModalMessage"></p>
+      <button type="button" class="btn btn-primary" id="successModalBtn">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

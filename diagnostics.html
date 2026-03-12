@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Диагностика знаний — 5×5</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span>5×5</span></a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html">Калькулятор баллов</a>
+        <a href="diagnostics.html" class="active">Диагностика</a>
+        <a href="blanks.html">Тренажер бланков</a>
+        <a href="index.html#tariffs">Тарифы</a>
+      </nav>
+      <button type="button" class="header-cta pulse-on-click" data-open-floating-form>Бесплатный пробный урок</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="navMobile">
+      <a href="index.html">Главная</a>
+      <a href="calculator.html">Калькулятор баллов</a>
+      <a href="diagnostics.html">Диагностика</a>
+      <a href="blanks.html">Тренажер бланков</a>
+      <a href="index.html#tariffs">Тарифы</a>
+      <a href="#" data-open-floating-form>Бесплатный пробный урок</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="page-header reveal">
+          <h1>Пройди диагностику за 3 минуты и узнай свои слабые места</h1>
+        </div>
+
+        <div class="diagnostics-subject-picker reveal" id="subjectPicker">
+          <p class="diagnostics-subject-intro">Выбери предмет — и мы покажем тест по нему.</p>
+          <div class="diagnostics-subject-grid" id="subjectGrid"></div>
+        </div>
+
+        <div id="quizWrap" style="display: none;">
+          <div class="quiz-progress reveal">
+            <div class="progress-bar-wrap">
+              <div class="progress-bar-fill" id="quizProgressBar" style="width: 14.28%"></div>
+            </div>
+            <p class="quiz-progress-text">Вопрос <span id="currentQ">1</span> из 7</p>
+          </div>
+
+          <div class="quiz-question-card reveal" id="questionCard">
+            <h3 id="questionText"></h3>
+            <ul class="quiz-options" id="quizOptions"></ul>
+            <div class="quiz-nav">
+              <button type="button" class="btn btn-ghost" id="btnPrev" disabled>Назад</button>
+              <button type="button" class="btn btn-primary pulse-on-click" id="btnNext">Далее</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagnostics-result" id="diagnosticsResult">
+          <h3 id="diagnosticsResultTitle">Ваши слабые места диагностированы:</h3>
+          <div id="topicRows"></div>
+          <p style="margin-top:24px;color:var(--color-text-muted)">
+            Именно на эти темы мы сделаем упор на курсе. Запишись на бесплатный пробный урок, и преподаватель разберет их с тобой лично.
+          </p>
+          <button type="button" class="btn btn-primary pulse-on-click" style="margin-top:20px" data-open-floating-form>Записаться на пробный урок</button>
+          <button type="button" class="btn btn-ghost" style="margin-top:12px;margin-left:0" id="btnAnotherSubject">Пройти диагностику по другому предмету</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span>5×5</span></div>
+        <p>Подготовка к ЕГЭ и ОГЭ с ИИ-помощником и интерактивными инструментами.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="mailto:5×5_msc@gmail.com">5×5_msc@gmail.com</a></li>
+          <li><a href="tel:+78007642975">8 800 764-29-75</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Соцсети</h4>
+        <ul>
+          <li><a href="https://vk.ru/about" target="_blank" rel="noopener">ВКонтакте</a></li>
+          <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 5×5. ООО «5×5». Политика конфиденциальности.</p>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <button type="button" class="floating-cta-btn pulse-on-click" data-open-floating-form title="Бесплатный пробный урок">Пробный урок</button>
+  </div>
+  <div class="floating-form-overlay" id="floatingFormOverlay"></div>
+  <div class="floating-form" id="floatingForm">
+    <h3>Бесплатный пробный урок</h3>
+    <form id="floatingFormEl">
+      <div class="form-group">
+        <label for="floatName">Имя</label>
+        <input type="text" id="floatName" name="name" placeholder="Как к вам обращаться?" required>
+      </div>
+      <div class="form-group">
+        <label for="floatPhone">Телефон</label>
+        <input type="tel" id="floatPhone" name="phone" placeholder="+7 (___) ___-__-__" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Записаться</button>
+    </form>
+  </div>
+
+  <div class="success-modal-overlay" id="successModalOverlay">
+    <div class="success-modal">
+      <h3>Спасибо!</h3>
+      <p id="successModalMessage"></p>
+      <button type="button" class="btn btn-primary" id="successModalBtn">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/diagnostics.js"></script>
+</body>
+</html>

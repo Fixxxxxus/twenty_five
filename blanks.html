@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тренажер бланков — 5×5</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span>5×5</span></a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html">Калькулятор баллов</a>
+        <a href="diagnostics.html">Диагностика</a>
+        <a href="blanks.html" class="active">Тренажер бланков</a>
+        <a href="index.html#tariffs">Тарифы</a>
+      </nav>
+      <button type="button" class="header-cta pulse-on-click" data-open-floating-form>Бесплатный пробный урок</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="navMobile">
+      <a href="index.html">Главная</a>
+      <a href="calculator.html">Калькулятор баллов</a>
+      <a href="diagnostics.html">Диагностика</a>
+      <a href="blanks.html">Тренажер бланков</a>
+      <a href="index.html#tariffs">Тарифы</a>
+      <a href="#" data-open-floating-form>Бесплатный пробный урок</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="page-header reveal">
+          <h1>Тренажер бланков: не потеряй баллы на оформлении</h1>
+        </div>
+
+        <div class="blanks-intro reveal">
+          <p>Каждый год тысячи учеников теряют 5–10 баллов из-за неправильного заполнения бланков. Наш тренажер научит тебя делать это без ошибок.</p>
+        </div>
+
+        <div class="blanks-form-card blank-registration-card reveal">
+          <h2 class="blank-form-title">ЕДИНЫЙ ГОСУДАРСТВЕННЫЙ ЭКЗАМЕН — 2025</h2>
+          <p class="blank-form-subtitle">БЛАНК РЕГИСТРАЦИИ</p>
+          <form id="blanksForm">
+            <div class="blank-row" data-row="1">
+              <div class="blank-field" data-label="Код региона" data-cells="2" data-type="digits" data-required="true" data-hint="Вводи свой код региона"></div>
+              <div class="blank-field" data-label="Код образовательной организации" data-cells="5" data-type="digits" data-required="true" data-example="11385" data-hint="Предположим, что твой код образовательной организации — 11385"></div>
+              <div class="blank-field" data-label="Класс № Буква" data-cells="3" data-type="mixed" data-required="true" data-hint="Вводи свой номер класса и его букву"></div>
+              <div class="blank-field" data-label="Код ППЭ" data-cells="4" data-type="digits" data-required="true" data-example="7689" data-hint="Предположим, что твой код ППЭ — 7689"></div>
+              <div class="blank-field" data-label="Номер аудитории" data-cells="3" data-type="digits" data-required="true" data-example="308" data-hint="Предположим, что твой номер аудитории — 308"></div>
+            </div>
+            <div class="blank-row" data-row="2">
+              <div class="blank-field" data-label="Код предмета" data-cells="3" data-type="digits" data-required="true" data-example="01" data-hint="Предположим, что ты сдаёшь русский язык и твой код предмета — 01"></div>
+              <div class="blank-field" data-label="Название предмета" data-cells="3" data-type="letters" data-required="true" data-example="РУС" data-hint="Напоминаю, что ты сдаёшь русский :)"></div>
+              <div class="blank-field blank-field-date" data-label="Дата проведения ЕГЭ (ДД-ММ-ГГ)" data-date="dd-mm-yy" data-required="true" data-example="040626" data-hint="Предположим, что русский ты будешь сдавать 4 июня 2026 года (04-06-26)"></div>
+              <div class="blank-field" data-label="Резерв — 1" data-cells="3" data-type="digits" data-required="false" data-hint="Резерв 1 чаще всего остаётся пустым, но ты можешь ввести туда любые числа"></div>
+            </div>
+            <div class="blank-form-actions">
+              <button type="button" class="btn btn-primary pulse-on-click" id="checkBlanksBtn">Проверить бланк</button>
+            </div>
+          </form>
+          <div class="blanks-check-result" id="blanksCheckResult"></div>
+          <p class="blank-form-instruction">Заполнять гелевой или капиллярной ручкой ЧЕРНЫМИ чернилами ЗАГЛАВНЫМИ ПЕЧАТНЫМИ БУКВАМИ. Образцы: АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ 0123456789</p>
+        </div>
+
+        <div class="checklist-block reveal">
+          <h2>Держи краткий чек-лист правил заполнения бланков</h2>
+          <ul id="rulesChecklist">
+            <li data-rule="1" class="done"><span class="check-icon"></span> В одну клетку — только один символ</li>
+            <li data-rule="2" class="done"><span class="check-icon"></span> Писать заглавными печатными буквами (где требуются буквы)</li>
+            <li data-rule="3" class="done"><span class="check-icon"></span> В полях «Код региона», «Код ППЭ» и т.п. — только цифры</li>
+            <li data-rule="4" class="done"><span class="check-icon"></span> Дата в формате ДД-ММ-ГГ (день, месяц, год двумя цифрами)</li>
+            <li data-rule="5" class="done"><span class="check-icon"></span> Использовать гелевую или капиллярную ручку чёрного цвета</li>
+            <li data-rule="6" class="done"><span class="check-icon"></span> Не выходить за границы клеток</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand"><span>5×5</span></div>
+        <p>Подготовка к ЕГЭ и ОГЭ с ИИ-помощником и интерактивными инструментами.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="mailto:5×5_msc@gmail.com">5×5_msc@gmail.com</a></li>
+          <li><a href="tel:+78007642975">8 800 764-29-75</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Соцсети</h4>
+        <ul>
+          <li><a href="https://vk.ru/about" target="_blank" rel="noopener">ВКонтакте</a></li>
+          <li><a href="https://web.telegram.org/" target="_blank" rel="noopener">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 5×5. ООО «5×5». Политика конфиденциальности.</p>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <button type="button" class="floating-cta-btn pulse-on-click" data-open-floating-form title="Бесплатный пробный урок">Пробный урок</button>
+  </div>
+  <div class="floating-form-overlay" id="floatingFormOverlay"></div>
+  <div class="floating-form" id="floatingForm">
+    <h3>Бесплатный пробный урок</h3>
+    <form id="floatingFormEl">
+      <div class="form-group">
+        <label for="floatName">Имя</label>
+        <input type="text" id="floatName" name="name" placeholder="Как к вам обращаться?" required>
+      </div>
+      <div class="form-group">
+        <label for="floatPhone">Телефон</label>
+        <input type="tel" id="floatPhone" name="phone" placeholder="+7 (___) ___-__-__" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Записаться</button>
+    </form>
+  </div>
+
+  <div class="success-modal-overlay" id="successModalOverlay">
+    <div class="success-modal">
+      <h3>Спасибо!</h3>
+      <p id="successModalMessage"></p>
+      <button type="button" class="btn btn-primary" id="successModalBtn">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/blanks.js"></script>
+</body>
+</html>
